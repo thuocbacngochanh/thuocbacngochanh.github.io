@@ -223,6 +223,11 @@ input[aria-invalid="true"] { border-color: var(--cinnabar); }
 .map { border-radius: var(--radius); overflow: hidden; margin-bottom: 14px; aspect-ratio: 16 / 10; background: rgba(255, 255, 255, .1); }
 .map iframe { width: 100%; height: 100%; border: 0; }
 
+.btn-outline { background: transparent; color: #f0d9a8; border: 1px solid rgba(240, 217, 168, .6); }
+.btn-outline:hover { background: rgba(240, 217, 168, .12); }
+.review-cta { margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .15); }
+.review-cta p { color: rgba(255, 255, 255, .8); font-size: .95rem; }
+
 /* Footer */
 .site-footer { background: #17140f; color: rgba(255, 255, 255, .7); font-size: .9rem; padding: 40px 0 90px; }
 .footer-inner { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; }
